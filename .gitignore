@@ -1,0 +1,6 @@
+/target/
+/release/
+/data/
+*.pdb
+*.dll.old
+*.log

@@ -1,0 +1,22 @@
+[package]
+name = "new_apo_gui"
+version.workspace = true
+edition.workspace = true
+build = "build.rs"
+
+[[bin]]
+name = "AetherEQ"
+path = "src/main.rs"
+
+[build-dependencies]
+winres = "0.1"
+
+[dependencies]
+shared = { path = "../shared" }
+dsp = { path = "../dsp" }
+installer = { path = "../installer" }
+eframe.workspace = true
+egui.workspace = true
+rfd.workspace = true
+serde_json.workspace = true
+cpal = "0.15"

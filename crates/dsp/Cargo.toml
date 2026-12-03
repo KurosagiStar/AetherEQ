@@ -1,0 +1,12 @@
+[package]
+name = "dsp"
+version.workspace = true
+edition.workspace = true
+
+[features]
+default = []
+mic = ["dep:nnnoiseless"]
+
+[dependencies]
+shared = { path = "../shared" }
+nnnoiseless = { version = "0.5", optional = true }
